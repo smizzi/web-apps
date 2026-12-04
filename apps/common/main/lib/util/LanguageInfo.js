@@ -146,6 +146,7 @@ Common.util.LanguageInfo = new(function() {
         0x3009 : ["en-ZW", "English (Zimbabwe)", "English (Zimbabwe)"],
         0x3c09 : ["en-HK", "English (Hong Kong)", "English (Hong Kong)"],
         0x3809 : ["en-ID", "English (Indonesia)", "English (Indonesia)"],
+        0x1809 : ["en-IE", "English (Ireland)", "English (Ireland)"],
         0x0025 : ["et", "Eesti"],
         0x0425 : ["et-EE", "Eesti (Eesti)", "Estonian (Estonia)"],
         0x0038 : ["fo", "Føroyskt"],
@@ -524,7 +525,7 @@ Common.util.LanguageInfo = new(function() {
         getRegionalData: function() {
             if (regionalData) return regionalData;
 
-            regionalData = [{ value: 0x0401 }, { value: 0x042C }, { value: 0x0402 }, { value: 0x0405 }, { value: 0x0406 }, { value: 0x0C07 }, { value: 0x0407 },  {value: 0x0807}, { value: 0x0408 }, { value: 0x0C09 }, { value: 0x3809 }, { value: 0x0809 }, { value: 0x0409 }, { value: 0x0C0A }, { value: 0x080A },
+            regionalData = [{ value: 0x0401 }, { value: 0x042C }, { value: 0x0402 }, { value: 0x0405 }, { value: 0x0406 }, { value: 0x0C07 }, { value: 0x0407 },  {value: 0x0807}, { value: 0x0408 }, { value: 0x0C09 }, { value: 0x3809 }, { value: 0x1809},{ value: 0x0809 }, { value: 0x0409 }, { value: 0x0C0A }, { value: 0x080A },
                 { value: 0x040B }, { value: 0x040C }, { value: 0x100C }, { value: 0x0421 }, { value: 0x0410 }, { value: 0x0810 }, { value: 0x0411 }, { value: 0x0412 }, { value: 0x0426 }, { value: 0x040E }, { value: 0x0413 }, { value: 0x0415 }, { value: 0x0416 },
                 { value: 0x0816 }, { value: 0x0419 }, { value: 0x041B }, { value: 0x0424 }, { value: 0x281A }, { value: 0x241A }, { value: 0x081D }, { value: 0x041D }, { value: 0x041F }, { value: 0x0422 }, { value: 0x042A }, { value: 0x0804 }, { value: 0x0404 }];
 
